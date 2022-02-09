@@ -80,7 +80,7 @@
 
 ### Where can I store some context in an `NSMenuItem`?
 
-https://developer.apple.com/documentation/appkit/nsmenuitem/1514834-representedobject?language=objc
+`[NSMenuItem.representedObject](https://developer.apple.com/documentation/appkit/nsmenuitem/1514834-representedobject?language=objc)`
 
 ### How do I make a window resize based on the contents of its panes, such as in preferences?
 
