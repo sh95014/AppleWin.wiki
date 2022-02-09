@@ -22,18 +22,24 @@
         if (substringRange.length == 1) {
 ```
 
+### How do I get the name of the app?
+
+```
+    [NSRunningApplication currentApplication].localizedName
+```
+
+### How do I play a system sound?
+
+```
+    [[NSSound soundNamed:@"Blow"] play];
+```
+
 ## Cocoa
 
 ### How do I load a SF Symbol?
 
 ```
     [NSImage imageWithSystemSymbolName:@"..." accessibilityDescription:@""]
-```
-
-### How do I get the name of the app?
-
-```
-    [NSRunningApplication currentApplication].localizedName
 ```
 
 ### How do I convert a bitmap into a PNG?
@@ -44,12 +50,6 @@
     NSBitmapImageRep *newRep = [[NSBitmapImageRep alloc] initWithCGImage:cgRef];
     [newRep setSize:[image size]];
     NSData *pngData = [newRep representationUsingType:NSBitmapImageFileTypePNG properties:@{}];
-```
-
-### How do I play a system sound?
-
-```
-    [[NSSound soundNamed:@"Blow"] play];
 ```
 
 ### How do I duplicate a `NSView` based on a template?
@@ -158,7 +158,7 @@ Use `NSMenuItem`'s [representedObject](https://developer.apple.com/documentation
         if (event.keyCode == kVK_CapsLock) {
 ````
 
-### How do I know if the Control key was pressed?
+### How do I know if the `Control` key was pressed?
 
 ```
     - (void)keyDown:(NSEvent *)event {
