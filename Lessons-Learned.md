@@ -80,7 +80,7 @@
 
 ### Where can I store some context in an `NSMenuItem`?
 
-`[NSMenuItem.representedObject](https://developer.apple.com/documentation/appkit/nsmenuitem/1514834-representedobject?language=objc)`
+Use `NSMenuItem`'s [representedObject](https://developer.apple.com/documentation/appkit/nsmenuitem/1514834-representedobject?language=objc)
 
 ### How do I make a window resize based on the contents of its panes, such as in preferences?
 
@@ -259,7 +259,7 @@
 
 ### How do I replace the home directory in a path name with the "~" character?
 
-https://developer.apple.com/documentation/foundation/nsstring/1407943-stringbyabbreviatingwithtildeinp
+Use `NSString`'s [stringByAbbreviatingWithTildeInPath](https://developer.apple.com/documentation/foundation/nsstring/1407943-stringbyabbreviatingwithtildeinp)
 
 ## Tools
 
