@@ -36,7 +36,9 @@
 
 ### How do I time an event precisely?
 
-Use [mach_absolute_time](https://developer.apple.com/documentation/kernel/1462446-mach_absolute_time).
+```
+    clock_gettime_nsec_np(CLOCK_UPTIME_RAW)
+```
 
 ## Cocoa
 
