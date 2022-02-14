@@ -40,6 +40,10 @@ NSLog(@"%s", __PRETTY_FUNCTION__);
 clock_gettime_nsec_np(CLOCK_UPTIME_RAW)
 ```
 
+### Why is the Help page just blank?
+
+Apparently `helpd` can't index your help pages while it's in Xcode. Works when you copy the binary to `/Applications`.
+
 ## Cocoa
 
 ### How do I load a SF Symbol?
