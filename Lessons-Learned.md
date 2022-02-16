@@ -288,3 +288,7 @@ Find the symbol you want in the SF Symbols app and select it, then Edit > Copy I
 ```
 <img src="icon.svg" />
 ```
+
+### How do I tint the SVG to a specific color?
+
+Use https://codepen.io/sosuke/pen/Pjoqqp to generate the filter and set it in CSS.
