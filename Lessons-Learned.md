@@ -280,3 +280,11 @@ Use `NSString`'s [stringByAbbreviatingWithTildeInPath](https://developer.apple.c
 ### How do I regenerate `.strings` files for localization?
 
 https://github.com/Flinesoft/BartyCrouch
+
+### How do I export one of the SF Symbols?
+
+Find the symbol you want in the SF Symbols app and select it, then Edit > Copy Image As... to copy the SVG into the pasteboard. Paste into a text editor and save as a .svg file. It can then be used in HTML as
+
+```
+<img src="icon.svg" />
+```
