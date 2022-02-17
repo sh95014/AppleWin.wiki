@@ -42,11 +42,11 @@ clock_gettime_nsec_np(CLOCK_UPTIME_RAW)
 
 ### What's actually required to make a help page?
 
-https://github.com/sh95014/AppleWin/commit/08acb6aa49d84035c80f0eb6ecfcafff7b737029
+Here's a good [step-by-step tutorial](https://alastairs-place.net/posts/2/), and [here](https://github.com/sh95014/AppleWin/commit/6487f269da7cf6fcf03ef8c224440d2f0ef61cd2) is where I finally got search to work.
 
 ### Why is the Help page just blank?
 
-Apparently `helpd` can't index your help pages while it's in Xcode. Works when you copy the binary to `/Applications`.
+Apparently `helpd` only observes a few directories to update its index, and Xcode build output directories aren't included. Copy the binary to `/Applications`.
 
 ## Cocoa
 
